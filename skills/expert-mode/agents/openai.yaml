@@ -1,0 +1,5 @@
+interface:
+  display_name: "按需专家协作"
+  short_description: "按任务风险拆分工作，限制并行写入，并核对评审证据与退出条件"
+policy:
+  allow_implicit_invocation: false

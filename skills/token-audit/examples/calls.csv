@@ -1,0 +1,5 @@
+call,session,input,cached,output
+a1,A,400,100,50
+b1,B,250,100,25
+a2,A,500,400,40
+b2,B,250,200,35
